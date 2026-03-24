@@ -5,7 +5,20 @@
 [![React](https://img.shields.io/badge/React-19.2.0-blue.svg)](https://reactjs.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-9.2.1-green.svg)](https://www.mongodb.com/)
 
+# FlowAlgo: CPU Scheduling and Data Structure Visualizer
+
+[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-19.2.0-blue.svg)](https://reactjs.org/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-9.2.1-green.svg)](https://www.mongodb.com/)
+
 FlowAlgo is a comprehensive web application that provides interactive visualizations and simulations for CPU scheduling algorithms and data structures. Built with modern web technologies, it offers an intuitive interface for learning and understanding complex algorithms through visual representations.
+
+## 🚀 Live Demo
+
+Experience FlowAlgo live: **[https://cpu-scheduler-taupe.vercel.app/](https://cpu-scheduler-taupe.vercel.app/)**
+
+_Note: The live demo uses a cloud database and may have authentication features enabled._
 
 ## 🌟 Features
 
