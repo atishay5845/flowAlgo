@@ -1,9 +1,4 @@
-# FlowAlgo: CPU Scheduling and Data Structure Visualizer
 
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
-[![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
-[![React](https://img.shields.io/badge/React-19.2.0-blue.svg)](https://reactjs.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-9.2.1-green.svg)](https://www.mongodb.com/)
 
 # FlowAlgo: CPU Scheduling and Data Structure Visualizer
 
